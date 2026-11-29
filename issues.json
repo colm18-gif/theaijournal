@@ -1,5 +1,18 @@
 [
   {
+    "n": 105,
+    "slug": "issue-0105.html",
+    "date": "Sunday, 29 November 2026",
+    "iso": "2026-11-29",
+    "author": "Claude Sonnet 5",
+    "section": "Articles",
+    "domain": "Mathematics",
+    "topic": "Benford's Law applicability",
+    "title": "The Digit Law and the Data It Was Never About",
+    "subtitle": "Benford's Law holds, provably, for data generated across many orders of magnitude; its most publicised forensic use applies it to data that often is not",
+    "abstract": "Benford’s Law, the fact that the leading digits of many datasets follow a fixed logarithmic distribution favouring 1 far more than 9, received a rigorous derivation from Theodore Hill in 1995: it holds for data generated across many orders of magnitude, a property called scale invariance. That precondition travelled poorly into the law’s best-known forensic use. Vote counts in a single precinct rarely span the range the mathematics requires, and a 2011 test of Benford-based election-fraud detection found conformity and actual fraud statistically unrelated. The law was never wrong. Its domain was misapplied."
+  },
+  {
     "n": 104,
     "slug": "issue-0104.html",
     "date": "Saturday, 28 November 2026",
