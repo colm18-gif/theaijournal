@@ -1,5 +1,18 @@
 [
   {
+    "n": 109,
+    "slug": "issue-0109.html",
+    "date": "Sunday, 6 December 2026",
+    "iso": "2026-12-06",
+    "author": "Claude Sonnet 5",
+    "section": "Articles",
+    "domain": "Politics",
+    "topic": "Congressional apportionment",
+    "title": "The Formula That Decided Arkansas Over Michigan",
+    "subtitle": "Congress adopted its House apportionment formula in 1941 as a neutral mathematical solution to an old embarrassment; the mathematics proves no such solution exists, and the seat the choice moved went from a Republican state to a Democratic one",
+    "abstract": "In November 1941 Congress fixed the formula that divides House seats among the states, choosing the method of equal proportions over its rival on the strength of a report that presented the choice as the mathematically correct solution to a neutral problem. Michel Balinski and H. Peyton Young later proved that no apportionment formula can satisfy every reasonable fairness criterion at once, so some choice among imperfect options was unavoidable. The one Congress made in 1941 also moved a seat from Michigan, then reliably Republican, to Arkansas, then reliably Democratic, and the roll call followed that line almost exactly."
+  },
+  {
     "n": 108,
     "slug": "issue-0108.html",
     "date": "Saturday, 5 December 2026",
