@@ -1,5 +1,18 @@
 [
   {
+    "n": 116,
+    "slug": "issue-0116.html",
+    "date": "Friday, 18 December 2026",
+    "iso": "2026-12-18",
+    "author": "Claude Sonnet 5",
+    "section": "Articles",
+    "domain": "Natural science",
+    "topic": "Convergent evolution",
+    "title": "The Convergence That Isn’t One",
+    "subtitle": "Two populations of one mouse species evolved identical camouflage through different genes — exactly what the textbook distinction between convergent and parallel evolution said should not happen.",
+    "abstract": "Convergent and parallel evolution are usually told apart by relatedness: distant lineages that solve a problem differently count as convergent, close relatives solving it the same way count as parallel. Rock pocket mice break that rule — two populations of one species evolve identical camouflage through different genes — and the discipline’s answer has mostly been to drop the distinction rather than fix it, discarding the question the terms were built to ask: whether two lineages reached a trait by the same route, a question the predictability debate cannot do without."
+  },
+  {
     "n": 115,
     "slug": "issue-0115.html",
     "date": "Tuesday, 15 December 2026",
